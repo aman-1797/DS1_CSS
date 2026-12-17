@@ -1,0 +1,25 @@
+.container{
+    /* flex-direction: column; */
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    /* justify-content: space-between;  */
+    /* justify-content: space-around;  */
+    /*space at corner, will be half to that of space at center*/
+    /* justify-content: space-evenly; */
+    /*every child element has zero order*/
+
+    gap: 10px;
+
+    display: flex;
+    border: 3px solid black;
+    width: 650px;
+    height: 300px;
+}
+.item{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    background-color: red;
+    color: white;
+
+}
